@@ -52,6 +52,31 @@ Body Sample:
 }
 ```
 ### Response
+
+| Status Code | Description  |
+| -------------|:-----|
+| 200     | Success. Order Creation process started |
+| 400     | Bad Request. Body not valid. |
+
+## Get Order Status
+### Request
+
+Type: GET
+
+URL: http://[domain]/api/orders/status/{id}
+
+Url Parameters:
+
+| Property name       | Type           | Description  |
+| ------------------- |:-------------- |:-----|
+| id                  | string              | Order id |
+
+### Response
+| Status Code | Description  |
+| -------------|:-----|
+| 200     | Success. Order Created |
+| 404     | Not Found. Order Not exist. |
+
 Body Sample:
 ```
 {
