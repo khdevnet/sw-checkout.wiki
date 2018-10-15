@@ -1,1 +1,51 @@
-s
+<table>
+<tr>
+  <td>Document status</td><td>DRAFT</td>
+</tr>
+<tr>
+  <td>Document owner</td><td><a href="https://github.com/khdevnet">Anton Shcherbyna</a></td>
+</tr>
+<tr>
+  <td>Designer</td><td><a href="https://github.com/khdevnet">Anton Shcherbyna</a></td>
+</tr>
+</table>
+
+## Create Order Message
+### Request
+
+Type: RabbitMQ Message  
+Queue Name: process-order  
+Version: 1.0  
+Message Body:
+
+| Property name       | Type           | Description  |
+| ------------------- |:-------------- |:-----|
+| orderId             | string         | Order id |
+| customerName        | string         | Customer name |
+| customerAddress     | string         | Customer address |
+| Lines               | array          | Order items list |
+| Lines.ProductNumber | number         | Product identificator |
+| Lines.Quantity      | number         | Product Quantity |
+
+
+Body Sample:
+```
+{
+  "OrderId": "1333fe66-1ec8-4938-a1a2-24d9710b9109",
+  "CustomerName": "Han Solo",
+  "CustomerAddress": "Stars",
+  "Lines": [
+    {
+      "ProductNumber": 1,
+      "Quantity": 1
+    },
+    {
+      "ProductNumber": 2,
+      "Quantity": 1
+    },
+    {
+      "ProductNumber": 3,
+      "Quantity": 1
+    }
+  ]
+}
