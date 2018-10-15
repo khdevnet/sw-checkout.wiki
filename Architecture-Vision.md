@@ -14,7 +14,7 @@
 ![Highlevel Architecture Vision](https://github.com/khdevnet/sw-checkout/blob/master/docs/images/HighlevelArchitectureVision.png)
 
 ## Components
-* [Web Api]()
+* Web Api
 * Order Handler
 * [Checkout Database](https://github.com/khdevnet/warehouse-graphql)
 
