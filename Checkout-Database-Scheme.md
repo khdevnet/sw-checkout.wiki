@@ -14,6 +14,7 @@
 * Type: MS SQL Server Database
 * Collation: SQL_Latin1_General_CP1_CI_AS
 
+## Database scheme
 ![Scheme](https://github.com/khdevnet/sw-checkout/blob/master/docs/images/DatabaseScheme.png)
 
 ## Tables
