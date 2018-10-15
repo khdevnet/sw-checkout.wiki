@@ -14,8 +14,8 @@
 ![Highlevel Architecture Vision](https://github.com/khdevnet/sw-checkout/blob/master/docs/images/HighlevelArchitectureVision.png)
 
 ## Components
-* [HTTP REST API](https://developers.facebook.com/docs/javascript)
-* [Read HTTP REST API](https://developers.facebook.com/docs/javascript)
+* [HTTP REST API](https://github.com/khdevnet/sw-checkout/wiki/HTTP-Rest-API-Specification)
+* [Read HTTP REST API](https://github.com/khdevnet/sw-checkout/wiki/Read-Rest-API-Specification)
 * [Create Order Message](https://github.com/khdevnet/warehouse-frontend)
 * Order Handler flow state
 * [Process Order Queue](https://github.com/khdevnet/warehouse-frontend)
