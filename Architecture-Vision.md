@@ -15,6 +15,7 @@
 
 ## Components
 * Web Api
+* [Process order queue](http://localhost:8080/#/queues/%2F/processorder)
 * Order Handler
 * [Checkout Database](https://github.com/khdevnet/sw-checkout/wiki/Checkout-Database-Scheme)
 
