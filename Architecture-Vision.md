@@ -16,7 +16,7 @@
 ## Components
 * Web Api
 * Order Handler
-* [Checkout Database](https://github.com/khdevnet/warehouse-graphql)
+* [Checkout Database](https://github.com/khdevnet/sw-checkout/wiki/Checkout-Database-Scheme)
 
 ## Contracts
 * [HTTP REST API](https://github.com/khdevnet/sw-checkout/wiki/HTTP-Rest-API-Specification)
