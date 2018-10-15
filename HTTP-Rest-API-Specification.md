@@ -1,4 +1,4 @@
-## Star Wars store checkout API Specification
+## HTTP Rest API Specification
 <table>
 <tr>
   <td>Document status</td><td>DRAFT</td>
