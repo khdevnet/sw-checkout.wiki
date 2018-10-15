@@ -14,9 +14,12 @@
 ![Highlevel Architecture Vision](https://github.com/khdevnet/sw-checkout/blob/master/docs/images/HighlevelArchitectureVision.png)
 
 ## Components
+* [Web Api](https://github.com/khdevnet/warehouse-graphql)
+* Order Handler
+* [Checkout Database](https://github.com/khdevnet/warehouse-graphql)
+
+## Contracts
 * [HTTP REST API](https://github.com/khdevnet/sw-checkout/wiki/HTTP-Rest-API-Specification)
 * [Read HTTP REST API](https://github.com/khdevnet/sw-checkout/wiki/Read-Rest-API-Specification)
 * [Create Order Message](https://github.com/khdevnet/warehouse-frontend)
-* Order Handler flow state
 * [Process Order Queue](https://github.com/khdevnet/warehouse-frontend)
-* [Checkout Database Scheme](https://github.com/khdevnet/warehouse-graphql) - provides an API to interact with Frontend
