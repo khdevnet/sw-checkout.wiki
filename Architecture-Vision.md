@@ -11,17 +11,12 @@
 </table>
 
 ## High Level Architecture Vision
-![Highlevel Architecture Vision](https://github.com/khdevnet/warehouse/blob/master/docs/Architecture/HighlevelArchitectureVision.png)
+![Highlevel Architecture Vision](https://github.com/khdevnet/sw-checkout/blob/master/docs/images/HighlevelArchitectureVision.png)
 
 ## Components
-* [Facebook OAuth](https://developers.facebook.com/docs/javascript) - Authorization SDK from Facebook
-* [Frontend Component](https://github.com/khdevnet/warehouse-frontend) - provides UI of application to end users
-* [GraphQL Component](https://github.com/khdevnet/warehouse-graphql) - provides an API to interact with Frontend
-* [Products Component](https://github.com/khdevnet/warehouse-products) - provides an API for Products CRUD operations
-
-## Contracts
-* [HTTP GraphQL API](https://github.com/khdevnet/warehouse-graphql/wiki/GraphQL-API--Specification)
-* Products HTTP REST API
-
-## Future Improvments
-* Add "Message bus" to avoid concurrency entity updating 
+* [HTTP REST API](https://developers.facebook.com/docs/javascript)
+* [Read HTTP REST API](https://developers.facebook.com/docs/javascript)
+* [Create Order Message](https://github.com/khdevnet/warehouse-frontend)
+* Order Handler flow state
+* [Process Order Queue](https://github.com/khdevnet/warehouse-frontend)
+* [Checkout Database Scheme](https://github.com/khdevnet/warehouse-graphql) - provides an API to interact with Frontend
