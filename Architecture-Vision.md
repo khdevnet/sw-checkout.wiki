@@ -14,12 +14,16 @@
 ![Highlevel Architecture Vision](https://github.com/khdevnet/sw-checkout/blob/master/docs/images/HighlevelArchitectureVision.png)
 
 ## Components
-* [Web Api](https://github.com/khdevnet/warehouse-graphql)
+* [Web Api]()
 * Order Handler
 * [Checkout Database](https://github.com/khdevnet/warehouse-graphql)
 
 ## Contracts
 * [HTTP REST API](https://github.com/khdevnet/sw-checkout/wiki/HTTP-Rest-API-Specification)
 * [Read HTTP REST API](https://github.com/khdevnet/sw-checkout/wiki/Read-Rest-API-Specification)
-* [Create Order Message](https://github.com/khdevnet/warehouse-frontend)
-* [Process Order Queue](https://github.com/khdevnet/warehouse-frontend)
+* [Create Order Messages](https://github.com/khdevnet/warehouse-frontend)
+
+### Frameworks & Architecture Styles
+  * [CQRS Architecture](https://martinfowler.com/bliki/CQRS.html)
+  * [Onion Architecture](https://jeffreypalermo.com/2008/07/the-onion-architecture-part-1/)
+  * [Docker](https://www.docker.com/)
