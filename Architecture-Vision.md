@@ -21,7 +21,9 @@
 ## Contracts
 * [HTTP REST API](https://github.com/khdevnet/sw-checkout/wiki/HTTP-Rest-API-Specification)
 * [Read HTTP REST API](https://github.com/khdevnet/sw-checkout/wiki/Read-Rest-API-Specification)
-* [Create Order Messages](https://github.com/khdevnet/warehouse-frontend)
+* [Create Order Message](https://github.com/khdevnet/sw-checkout/wiki/Order-Messages#create-order-message)
+* Update Order Message
+* Complete Order Message
 
 ### Frameworks & Architecture Styles
   * [CQRS Architecture](https://martinfowler.com/bliki/CQRS.html)
