@@ -11,22 +11,28 @@
 </table>
 
 ## High Level Architecture Vision
-![Highlevel Architecture Vision](https://github.com/khdevnet/sw-checkout/blob/master/docs/images/HighlevelArchitectureVision.png)
+#### Web Api 
+![Web Api Architecture Vision](https://github.com/khdevnet/sw-checkout/blob/master/docs/images/WebApiArchitectureVision.png)
+
+#### Message handler 
+![Message handler Architecture Vision](https://github.com/khdevnet/sw-checkout/blob/master/docs/images/MessageHandlerArchitectureVision.png)
+
+#### Read storage synchronizer
+![Read storage synchronizer Architecture Vision](https://github.com/khdevnet/sw-checkout/blob/master/docs/images/ReadStorageSynchronizerArchitectureVision.png)
 
 ## Components
 * Web Api
 * [Process order queue](http://localhost:8080/#/queues/%2F/processorder)
-* Order Handler
-* [Checkout Database](https://github.com/khdevnet/sw-checkout/wiki/Checkout-Database-Scheme)
+* Message Handler
+* [Database Scheme](https://github.com/khdevnet/sw-checkout/wiki/Checkout-Database-Scheme)
 
 ## Contracts
 * [HTTP REST API](https://github.com/khdevnet/sw-checkout/wiki/HTTP-Rest-API-Specification)
 * [Read HTTP REST API](https://github.com/khdevnet/sw-checkout/wiki/Read-Rest-API-Specification)
-* [Create Order Message](https://github.com/khdevnet/sw-checkout/wiki/Order-Messages#create-order-message)
-* Update Order Message
-* Complete Order Message
+* [Create Order Command](https://github.com/khdevnet/sw-checkout/wiki/Order-Messages#create-order-message)
+* Update Order Command
+* Complete Order Command
 
 ### Frameworks & Architecture Styles
   * [CQRS Architecture](https://martinfowler.com/bliki/CQRS.html)
   * [Onion Architecture](https://jeffreypalermo.com/2008/07/the-onion-architecture-part-1/)
-  * [Docker](https://www.docker.com/)
