@@ -14,9 +14,6 @@
 * Type: MS SQL Server Database
 * Collation: SQL_Latin1_General_CP1_CI_AS
 
-## Database scheme
-![Scheme](https://github.com/khdevnet/sw-checkout/blob/master/docs/images/DatabaseScheme.png)
-
 ## Tables
 Table: Orders
 
@@ -33,7 +30,6 @@ Table: OrderLines
 | Id                  | int              | Order line id |
 | OrderId             | uniqueidentifier | Order id |
 | LineStatus          | int              | Order line status |
-| WarehouseId         | int              | Warehouse identifier |
 | ProductId           | int              | Product identifier |
 | Quantity            | int              | Product quantity |
 
